@@ -35,6 +35,14 @@ const writeLinks = (links) => {
 };
 
 // API Routes
+app.get('/', (req, res) => {
+    res.send('Backend is running successfully!');
+});
+
+app.get('/api/health', (req, res) => {
+    res.json({ status: 'healthy', timestamp: new Date() });
+});
+
 app.get('/api/links', (req, res) => {
     res.json(readLinks());
 });

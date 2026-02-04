@@ -191,10 +191,10 @@ const LandingPage = () => {
                 <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
                     <div className="flex items-center space-x-2">
                         <TrendingUp className="text-emerald-500" size={24} />
-                        <span className="text-xl font-bold">EarnEdge</span>
+                        <span className="text-xl font-bold">EarnWala</span>
                     </div>
                     <div className="text-slate-500 text-sm">
-                        &copy; 2024 EarnEdge Community. All rights reserved.
+                        &copy; 2026 EarnWala Community. All rights reserved.
                     </div>
                     <div className="flex space-x-6 text-slate-500">
                         <a href="/admin" className="hover:text-emerald-400 transition-colors">Admin Panel</a>
